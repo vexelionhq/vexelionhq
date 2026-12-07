@@ -1,16 +1,19 @@
-## Hi there 👋
+# Vexelion
 
-<!--
-**vexelionhq/vexelionhq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT and growth studio in Casablanca. We build your online presence before you pay.
 
-Here are some ideas to get you started:
+## What we do
+- Websites of any kind: business sites, online stores, landing pages, portfolios
+- Brand and visual identity: logos, posters, print art
+- Content: viral social content, ad creatives
+- Tech help for students: projects, apps, bots, data work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Links
+- Website: https://vexelion.pages.dev
+- All links: https://vexelion.pages.dev/links
+- X: https://x.com/vexelionhq
+- Bluesky: https://bsky.app/profile/vexelionhq.bsky.social
+- TikTok: https://www.tiktok.com/@vexelionhq
+- Behance: https://www.behance.net/vexelionstudio
+- Pinterest: https://www.pinterest.com/vexelionhq/
+- Email: vexelionhq@proton.me
