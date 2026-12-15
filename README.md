@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="lattice-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="lattice-light.svg">
-  <img src="lattice-light.svg" alt="A lattice of dots with a slow wave of light travelling through it">
+  <source media="(prefers-color-scheme: dark)" srcset="botanical-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="botanical-light.svg">
+  <img src="botanical-light.svg" alt="Fine ink-drawn stems and a few flowers">
 </picture>
 
 # Vexelion
